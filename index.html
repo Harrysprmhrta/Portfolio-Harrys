@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>I Nyoman Harrys Primaharta — Interactive Portfolio</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- INTERACTIVE CANVAS BACKGROUND -->
+    <canvas id="canvas"></canvas>
+
+    <!-- FLOATING LAMP NAVBAR -->
+    <div class="navbar-wrapper">
+      <nav class="floating-nav">
+        <div class="nav-lamp-glow" id="nav-lamp"></div>
+        <div class="nav-active-pill" id="nav-pill"></div>
+
+        <a href="#home" class="nav-item active" onclick="setActiveNav(this)"
+          >Home</a
+        >
+        <a href="#capabilities" class="nav-item" onclick="setActiveNav(this)"
+          >Capabilities</a
+        >
+        <a href="#experience" class="nav-item" onclick="setActiveNav(this)"
+          >Experience</a
+        >
+        <a href="#web-projects" class="nav-item" onclick="setActiveNav(this)"
+          >Web Works</a
+        >
+        <a href="#design-projects" class="nav-item" onclick="setActiveNav(this)"
+          >Design Works</a
+        >
+        <a href="#tools" class="nav-item" onclick="setActiveNav(this)">Tools</a>
+        <a href="#contact" class="nav-item" onclick="setActiveNav(this)"
+          >Contact</a
+        >
+      </nav>
+
+      <button
+        class="theme-toggle-nav"
+        onclick="toggleTheme()"
+        title="Toggle Dark/Light Mode"
+      >
+        <i data-lucide="sun" id="theme-icon"></i>
+      </button>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home">
+      <div class="hero-container">
+        <div>
+          <div class="hero-hello-tag">HELLO, I'M</div>
+
+          <h1 class="hero-title">I Nyoman Harrys Primaharta</h1>
+
+          <div class="hero-typewriter-wrapper">
+            <span id="typewriter-text" class="typewriter-text"></span
+            ><span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-subtitle">
+            A 6th semester dual major in Information Systems and Visual
+            Communication Design who connects technical logic with creative
+            visual strategy. Experienced in end to end visual production and
+            brand identity execution. Highly adaptable, analytical, and driven
+            by continuous learning, I am eager to contribute my
+            multidisciplinary skills to dynamic teams and high-impact projects.
+          </p>
+
+          <div class="cta-group">
+            <a href="mailto:primaharta11@gmail.com" class="gradient-button">
+              <i data-lucide="mail"></i> Hire Me
+            </a>
+            <a
+              href="#web-projects"
+              class="gradient-button gradient-button-variant"
+            >
+              Explore Projects <i data-lucide="arrow-down"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="photo-card">
+            <div class="glow-card-wrapper">
+              <div class="glow-card-inner">
+                <img
+                  src="assets/profile.png"
+                  onerror="
+                    this.src =
+                      'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80'
+                  "
+                  alt="Harrys Primaharta"
+                  class="photo-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE CAPABILITIES & SKILL MATRIX SECTION -->
+    <section id="capabilities">
+      <h2 class="section-title">Core Capabilities & Domain Matrix</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px">
+        Synthesizing analytical Information Systems logic with Visual
+        Communication Design strategy.
+      </p>
+
+      <div class="capabilities-grid">
+        <!-- Domain 1: UI/UX & Digital Product -->
+        <div class="cap-card">
+          <div>
+            <div class="cap-header">
+              <div class="cap-icon-box">
+                <i data-lucide="layout" style="width: 24px; height: 24px"></i>
+              </div>
+              <span class="cap-number">01 / DOMAIN</span>
+            </div>
+            <h3 class="cap-title">UI/UX & Interactive Product</h3>
+            <ul class="cap-deliverables">
+              <li>High-fidelity Interactive Prototyping</li>
+              <li>User Journey & Experience Architecture</li>
+              <li>Design Systems & Component Libraries</li>
+              <li>Micro-interactions & UX Logic Flow</li>
+            </ul>
+          </div>
+          <div class="cap-tech-tags">
+            <span class="tech-badge">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="vertical-align: middle; margin-right: 4px"
+              >
+                <path
+                  d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"
+                />
+                <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z" />
+                <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z" />
+                <path
+                  d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"
+                />
+                <path
+                  d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"
+                />
+              </svg>
+              Figma
+            </span>
+            <span class="tech-badge"
+              ><i data-lucide="layers" style="width: 13px"></i> Design
+              System</span
+            >
+            <span class="tech-badge"
+              ><i data-lucide="smartphone" style="width: 13px"></i> Mobile/Web
+              UI</span
+            >
+          </div>
+        </div>
+
+        <!-- Domain 2: Frontend & Design-to-Code -->
+        <div class="cap-card">
+          <div>
+            <div class="cap-header">
+              <div class="cap-icon-box">
+                <i data-lucide="code" style="width: 24px; height: 24px"></i>
+              </div>
+              <span class="cap-number">02 / DOMAIN</span>
+            </div>
+            <h3 class="cap-title">Frontend & Web Systems</h3>
+            <ul class="cap-deliverables">
+              <li>Design-to-Code Pixel Perfect Execution</li>
+              <li>Responsive HTML5/CSS3 & JS Engines</li>
+              <li>Performance & Web Optimization</li>
+            </ul>
+          </div>
+          <div class="cap-tech-tags">
+            <span class="tech-badge"
+              ><i class="devicon-html5-plain" style="font-size: 12px"></i>
+              HTML/CSS/JS</span
+            >
+            <span class="tech-badge"
+              ><i class="devicon-vscode-plain" style="font-size: 12px"></i> VS
+              Code</span
+            >
+            <span class="tech-badge"
+              ><i data-lucide="database" style="width: 13px"></i> System
+              Logic</span
+            >
+          </div>
+        </div>
+
+        <!-- Domain 3: Brand Identity & Strategy -->
+        <div class="cap-card">
+          <div>
+            <div class="cap-header">
+              <div class="cap-icon-box">
+                <i data-lucide="palette" style="width: 24px; height: 24px"></i>
+              </div>
+              <span class="cap-number">03 / DOMAIN</span>
+            </div>
+            <h3 class="cap-title">Brand & Visual Strategy</h3>
+            <ul class="cap-deliverables">
+              <li>Luxury Hospitality & FnB Branding</li>
+              <li>Print Collateral & Packaging Design</li>
+              <li>Editorial & Publication Layouts</li>
+              <li>Digital Media & Social Assets</li>
+            </ul>
+          </div>
+          <div class="cap-tech-tags">
+            <span class="tech-badge"
+              ><i class="devicon-photoshop-plain" style="font-size: 12px"></i>
+              Photoshop</span
+            >
+            <span class="tech-badge"
+              ><i class="devicon-illustrator-plain" style="font-size: 12px"></i>
+              Illustrator</span
+            >
+            <span class="tech-badge"
+              ><i data-lucide="pen-tool" style="width: 13px"></i>
+              CorelDRAW</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Metrics Banner Strip -->
+      <div class="metrics-banner">
+        <div class="metric-item">
+          <div class="metric-icon">
+            <i data-lucide="award"></i>
+          </div>
+          <div class="metric-content">
+            <div class="metric-num">2+ Year</div>
+            <div class="metric-label-title">Professional Experience</div>
+            <div class="metric-label-sub">Hospitality & Brand Design</div>
+          </div>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-icon">
+            <i data-lucide="cpu"></i>
+          </div>
+          <div class="metric-content">
+            <div class="metric-num">IS × VCD</div>
+            <div class="metric-label-title">Dual Degree Synergy</div>
+            <div class="metric-label-sub">
+              Information Systems & Visual Communication Design
+            </div>
+          </div>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-icon">
+            <i data-lucide="folder-check"></i>
+          </div>
+          <div class="metric-content">
+            <div class="metric-num">23+</div>
+            <div class="metric-label-title">Delivered Works</div>
+            <div class="metric-label-sub">Web & Design Solutions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section id="experience">
+      <h2 class="section-title">Professional Experience</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px">
+        Proven track record in brand design, digital media production, and
+        technical event execution.
+      </p>
+
+      <div class="experience-timeline">
+        <div class="exp-bento-card">
+          <div class="exp-top-row">
+            <div>
+              <div class="exp-role-title">Marketing Trainee — Design Focus</div>
+              <div class="exp-company-sub">
+                Hotel Indigo Bali Seminyak Beach (2026)
+              </div>
+            </div>
+            <div class="exp-award-tag">
+              <i data-lucide="award" style="width: 16px"></i> Best Trainee
+              Inspiring Discovery (Batch 9)
+            </div>
+          </div>
+          <ul class="exp-bullet-list">
+            <li>
+              <b>Visual Branding Execution:</b> Conceptualized and crafted high
+              end promotional media, digital assets, and physical branding
+              collaterals within a luxury hospitality framework.
+            </li>
+            <li>
+              <b>Digital Asset Optimization:</b> Directed marketing
+              communication design strategies that increased audience engagement
+              across digital touchpoints.
+            </li>
+            <li>
+              <b>Cross-Functional Collaboration:</b> Partnered directly with the
+              marketing and creative team to ensure luxury brand consistency
+              across all hotel campaigns.
+            </li>
+          </ul>
+        </div>
+
+        <div class="exp-bento-card">
+          <div class="exp-top-row">
+            <div>
+              <div class="exp-role-title">
+                Vice Event Lead 'From Trash to Cash' (FTTC)
+              </div>
+              <div class="exp-company-sub">Rotary Club Denpasar (2026)</div>
+            </div>
+            <span
+              style="
+                font-size: 0.85rem;
+                font-weight: 700;
+                color: var(--text-muted);
+              "
+              >Denpasar, Bali</span
+            >
+          </div>
+          <ul class="exp-bullet-list">
+            <li>
+              <b>Strategic Event Leadership:</b> Led end to end visual layout
+              strategies, public identity design, and technical event workflows
+              for sustainability workshops.
+            </li>
+            <li>
+              <b>Systemic Coordination:</b> Supervised cross departmental
+              operations and creative branding teams to guarantee seamless
+              workshop and competition execution.
+            </li>
+          </ul>
+        </div>
+
+        <div class="exp-bento-card">
+          <div class="exp-top-row">
+            <div>
+              <div class="exp-role-title">
+                Audio Visual & Interactive (AVI) Volunteer
+              </div>
+              <div class="exp-company-sub">Ubud Food Festival (UFF) (2025)</div>
+            </div>
+            <span
+              style="
+                font-size: 0.85rem;
+                font-weight: 700;
+                color: var(--text-muted);
+              "
+              >Ubud, Bali</span
+            >
+          </div>
+          <ul class="exp-bullet-list">
+            <li>
+              <b>Digital Media & Production:</b> Managed real time audio visual
+              digital assets, technical system synchronization, and interactive
+              screen displays for international culinary stages.
+            </li>
+            <li>
+              <b>Technical Problem Solving:</b> Maintained high system
+              reliability and live media performance under high pressure event
+              conditions.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DIRECT GOOGLE DRIVE ACHIEVEMENTS BUTTON -->
+      <div style="margin-top: 36px; text-align: center">
+        <a
+          href="https://drive.google.com/drive/folders/1ymRsMD3G0VD1ymg7lOi4HUpDaDGEh6rU"
+          target="_blank"
+          class="gradient-button"
+        >
+          <i data-lucide="award"></i> Achievements
+        </a>
+      </div>
+    </section>
+
+    <!-- RECENT WEB PROJECTS -->
+    <section id="web-projects">
+      <div class="section-header-flex">
+        <div>
+          <h2 class="section-title">Selected Web Projects</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem">
+            Klik kartu untuk mengekspansi detail & melihat website live.
+          </p>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" onclick="scrollSlider('web-slider', -360)">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button class="slider-btn" onclick="scrollSlider('web-slider', 360)">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="slider-container" id="web-slider"></div>
+    </section>
+
+    <!-- RECENT DESIGN PROJECTS -->
+    <section id="design-projects">
+      <div class="section-header-flex">
+        <div>
+          <h2 class="section-title">Selected Design Projects</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem">
+            Klik kartu untuk mengekspansi detail & hasil karya visual.
+          </p>
+        </div>
+        <div class="slider-controls">
+          <button
+            class="slider-btn"
+            onclick="scrollSlider('design-slider', -360)"
+          >
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button
+            class="slider-btn"
+            onclick="scrollSlider('design-slider', 360)"
+          >
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="slider-container" id="design-slider"></div>
+    </section>
+
+    <!-- CLEAN INFINITE MARQUEE -->
+    <div class="tools-section" id="tools">
+      <div class="tools-title-sub">Tools & Technologies</div>
+      <div class="tools-title-main">Powering My Workflow</div>
+
+      <div class="marquee-container">
+        <div class="marquee-track">
+          <div class="tool-item">
+            <i class="devicon-vscode-plain tool-icon"></i
+            ><span class="tool-name">VS Code</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-photoshop-plain tool-icon"></i
+            ><span class="tool-name">Adobe Photoshop</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-illustrator-plain tool-icon"></i
+            ><span class="tool-name">Adobe Illustrator</span>
+          </div>
+          <div class="tool-item">
+            <i data-lucide="pen-tool" class="tool-icon"></i
+            ><span class="tool-name">CorelDRAW</span>
+          </div>
+          <div class="tool-item">
+            <i data-lucide="palette" class="tool-icon"></i
+            ><span class="tool-name">Canva</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-figma-plain tool-icon"></i
+            ><span class="tool-name">Figma</span>
+          </div>
+
+          <div class="tool-item">
+            <i class="devicon-vscode-plain tool-icon"></i
+            ><span class="tool-name">VS Code</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-photoshop-plain tool-icon"></i
+            ><span class="tool-name">Adobe Photoshop</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-illustrator-plain tool-icon"></i
+            ><span class="tool-name">Adobe Illustrator</span>
+          </div>
+          <div class="tool-item">
+            <i data-lucide="pen-tool" class="tool-icon"></i
+            ><span class="tool-name">CorelDRAW</span>
+          </div>
+          <div class="tool-item">
+            <i data-lucide="palette" class="tool-icon"></i
+            ><span class="tool-name">Canva</span>
+          </div>
+          <div class="tool-item">
+            <i class="devicon-figma-plain tool-icon"></i
+            ><span class="tool-name">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REFINED SIMPLE FOOTER -->
+    <footer id="contact">
+      <div class="footer-container">
+        <h2 class="footer-title">Let's Connect</h2>
+        <p class="footer-subtitle">
+          Open for collaboration and new project inquiries.
+        </p>
+
+        <div class="social-links-group">
+          <a
+            href="https://wa.me/6283117982932"
+            target="_blank"
+            class="social-icon-btn"
+            title="WhatsApp"
+          >
+            <i
+              data-lucide="message-circle"
+              style="width: 22px; height: 22px"
+            ></i>
+          </a>
+          <a
+            href="mailto:primaharta11@gmail.com"
+            class="social-icon-btn"
+            title="Send Email"
+          >
+            <i data-lucide="mail" style="width: 22px; height: 22px"></i>
+          </a>
+          <a
+            href="https://instagram.com/harrysprmhrta"
+            target="_blank"
+            class="social-icon-btn"
+            title="Instagram"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="copyright-text">© 2026 I Nyoman Harrys Primaharta.</div>
+      </div>
+    </footer>
+
+    <!-- COMPACT PREVIEW MODAL WITH TABS (UPDATED) -->
+    <div
+      class="modal-overlay"
+      id="project-modal"
+      onclick="closeModalOnOverlay(event)"
+    >
+      <div class="modal-container">
+        <button class="modal-close-btn" onclick="closeModal()">
+          <i data-lucide="x"></i>
+        </button>
+
+        <!-- HEADER & NAVIGATION TABS -->
+        <div class="modal-header-nav">
+          <div>
+            <div class="modal-category" id="modal-category">CATEGORY</div>
+            <h2 class="modal-title" id="modal-title">Project Title</h2>
+          </div>
+
+          <!-- TAB BUTTONS -->
+          <div class="modal-tabs">
+            <button
+              class="tab-btn active"
+              onclick="switchModalTab('overview', event)"
+            >
+              <i data-lucide="image" style="width: 16px"></i> Overview
+            </button>
+            <button class="tab-btn" onclick="switchModalTab('process', event)">
+              <i data-lucide="brain-circuit" style="width: 16px"></i> Thought
+              Process
+            </button>
+            <button
+              class="tab-btn"
+              id="pdf-tab-btn"
+              onclick="switchModalTab('pdf', event)"
+              style="display: none"
+            >
+              <i data-lucide="book-open" style="width: 16px"></i> Book / PDF
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 1: OVERVIEW & IMAGE -->
+        <div class="tab-content active" id="tab-overview">
+          <img
+            id="modal-img"
+            src=""
+            alt="Project Preview"
+            class="modal-hero-img"
+          />
+          <p
+            class="modal-description"
+            id="modal-desc"
+            style="
+              padding: 20px 24px;
+              color: var(--text-muted);
+              font-size: 0.95rem;
+            "
+          >
+            Short overview of the project...
+          </p>
+        </div>
+
+        <!-- TAB 2: THOUGHT PROCESS (GRID KARTU) -->
+        <div class="tab-content" id="tab-process">
+          <div class="process-grid">
+            <div class="process-card">
+              <div class="process-tag">01. THE PROBLEM</div>
+              <p id="process-problem">Problem statement goes here...</p>
+            </div>
+            <div class="process-card">
+              <div class="process-tag">02. LOGIC & STRATEGY</div>
+              <p id="process-strategy">Design / SI strategy goes here...</p>
+            </div>
+            <div class="process-card process-card-full">
+              <div class="process-tag">03. UNIQUE SELLING POINT (USP)</div>
+              <p id="process-usp">Key takeaway and USP goes here...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: PDF VIEWER -->
+        <div class="tab-content" id="tab-pdf">
+          <div style="width: 100%; height: 420px; background: #1a1a1a">
+            <iframe
+              id="modal-pdf-iframe"
+              src=""
+              width="100%"
+              height="100%"
+              style="border: none"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- FOOTER NAV -->
+        <div class="modal-body" style="padding-top: 0">
+          <div class="modal-footer-nav">
+            <div class="modal-nav-btns">
+              <button class="modal-nav-btn" onclick="navigateModal(-1)">
+                <i data-lucide="chevron-left" style="width: 16px"></i> Prev
+              </button>
+              <button class="modal-nav-btn" onclick="navigateModal(1)">
+                Next <i data-lucide="chevron-right" style="width: 16px"></i>
+              </button>
+            </div>
+            <a id="modal-link" href="#" target="_blank" class="modal-cta-btn">
+              Visit Live Website
+              <i data-lucide="external-link" style="width: 18px"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
